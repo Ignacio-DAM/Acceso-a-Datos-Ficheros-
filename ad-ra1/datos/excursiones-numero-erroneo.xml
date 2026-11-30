@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<excursiones fecha="2026-12-01">
+    <excursion id="1">
+        <nombre>Excursión con distancia ilegible</nombre>
+        <zona>Prueba</zona>
+        <dificultad>Media</dificultad>
+        <distancia unidad="km">mucha</distancia>
+        <plazas>1</plazas>
+    </excursion>
+</excursiones>

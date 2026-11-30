@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<excursiones fecha="2026-12-01">
+    <excursion id="1">
+        <nombre>Subida al Mulhacén desde Capileira</nombre>
+        <zona>Sierra Nevada</zona>
+        <dificultad>Alta</dificultad>
+        <distancia unidad="km">22.50</distancia>
+        <plazas>6</plazas>
+    </excursion>
+    <excursion id="2">
+        <nombre>Los Cahorros de Monachil</nombre>
+        <zona>Monachil</zona>
+        <dificultad>Baja</dificultad>
+        <distancia unidad="km">8.00</distancia>
+        <plazas>14</plazas>
+    </excursion>
+    <excursion id="3">
+        <nombre>Laguna de las Yeguas</nombre>
+        <zona>Sierra Nevada</zona>
+        <dificultad>Media</dificultad>
+        <distancia unidad="km">15.20</distancia>
+        <plazas>0</plazas>
+    </excursion>
+    <excursion id="4">
+        <nombre>Barranco de Poqueira</nombre>
+        <zona>Alpujarra</zona>
+        <dificultad>Media</dificultad>
+        <distancia unidad="km">12.40</distancia>
+        <plazas>9</plazas>
+    </excursion>
+    <excursion id="5">
+        <nombre>Circular Alfaguara &amp; Fuente Grande</nombre>
+        <zona>Sierra de Huétor</zona>
+        <dificultad>Baja</dificultad>
+        <distancia unidad="km">9.50</distancia>
+        <plazas>20</plazas>
+    </excursion>
+    <excursion id="6">
+        <nombre>Pico Veleta desde Hoya de la Mora</nombre>
+        <zona>Sierra Nevada</zona>
+        <dificultad>Alta</dificultad>
+        <distancia unidad="km">18.00</distancia>
+        <plazas>3</plazas>
+    </excursion>
+</excursiones>

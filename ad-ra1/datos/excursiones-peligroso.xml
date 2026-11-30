@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE excursiones [
+    <!ENTITY secreto SYSTEM "file:///etc/hostname">
+]>
+<excursiones fecha="2026-12-01">
+    <excursion id="1">
+        <nombre>&secreto;</nombre>
+        <zona>Prueba</zona>
+        <dificultad>Baja</dificultad>
+        <distancia unidad="km">1.00</distancia>
+        <plazas>1</plazas>
+    </excursion>
+</excursiones>

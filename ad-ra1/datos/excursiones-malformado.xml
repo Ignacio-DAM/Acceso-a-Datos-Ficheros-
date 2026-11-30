@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<excursiones fecha="2026-12-01">
+    <excursion id="1">
+        <nombre>Excursión con la etiqueta sin cerrar
+        <zona>Sierra Nevada</zona>
+    </excursion>
+</excursiones>
